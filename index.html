@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joel Misael Alvizo Rivera - CV</title>
+    <style>
+        :root {
+            --primary-color: #a82020;
+            --secondary-color: #7a1616;
+            --text-color: #333;
+            --bg-color: #fdfbfb;
+            --sidebar-bg: #fff;
+        }
+
+        @page {
+            size: A4;
+            margin: 15mm;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            display: flex;
+            min-height: 297mm;
+        }
+
+        .sidebar {
+            width: 30%;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 40px 25px;
+        }
+
+        .main-content {
+            width: 70%;
+            padding: 40px 50px;
+        }
+
+        .sidebar h1 {
+            font-size: 22pt;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.1;
+        }
+
+        .sidebar h2 {
+            font-size: 11pt;
+            font-weight: 400;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .sidebar .contact-info {
+            margin-bottom: 40px;
+        }
+
+        .sidebar .contact-info p {
+            font-size: 9pt;
+            margin: 8px 0;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            text-transform: uppercase;
+            font-size: 13pt;
+            border-bottom: 2px solid var(--primary-color);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+        }
+
+        .sidebar .section-title {
+            color: white;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 11pt;
+        }
+
+        .summary {
+            font-style: italic;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .experience-header h3 {
+            margin: 0;
+            font-size: 12pt;
+            color: var(--primary-color);
+        }
+
+        .experience-header span {
+            font-size: 9pt;
+            color: #777;
+            font-weight: bold;
+        }
+
+        .experience-subheader {
+            font-weight: bold;
+            font-size: 10pt;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        ul {
+            padding-left: 18px;
+            margin: 5px 0;
+        }
+
+        li {
+            font-size: 10pt;
+            margin-bottom: 5px;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            margin-bottom: 12px;
+            font-size: 9.5pt;
+        }
+
+        .skills-list strong {
+            display: block;
+            margin-bottom: 2px;
+            text-decoration: underline;
+        }
+
+        .download-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: background 0.3s;
+            z-index: 1000;
+        }
+
+        .download-btn:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* Responsive */
+        @media screen and (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                margin: 0;
+            }
+            .sidebar, .main-content {
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .download-btn {
+                bottom: 20px;
+                top: auto;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+        }
+
+        @media print {
+            .download-btn {
+                display: none;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="cv_joel_alvizo.pdf" class="download-btn" download>Download PDF</a>
+
+    <div class="container">
+        <div class="sidebar">
+            <h1>Joel Misael<br>Alvizo Rivera</h1>
+            <h2>Computer Systems Engineering Student</h2>
+            
+            <div class="section-title">Contact</div>
+            <div class="contact-info">
+                <p>Ocotlán, Jalisco, Mexico</p>
+                <p>+52 392 138 3049</p>
+                <p>joel.alvizo898@gmail.com</p>
+                <p>linkedin.com/in/joel-alvizo</p>
+                <p>github.com/JoelAlvizo</p>
+            </div>
+
+            <div class="section-title">Technical Skills</div>
+            <ul class="skills-list">
+                <li><strong>Languages</strong> Java, C, Python (FastAPI/Alembic), TypeScript, JavaScript, Assembly.</li>
+                <li><strong>Frameworks</strong> Next.js, Angular, NestJS, Flutter, Node.js.</li>
+                <li><strong>Cloud & DB</strong> AWS (EC2), Docker, PostgreSQL, Relational/NoSQL, System Architecture.</li>
+                <li><strong>Tools</strong> Git/GitHub, Jira, Agile (Scrum), VS Code.</li>
+            </ul>
+
+            <div class="section-title">Languages</div>
+            <ul class="skills-list">
+                <li><strong>Spanish</strong> Native</li>
+                <li><strong>English</strong> Intermediate / Technical</li>
+            </ul>
+        </div>
+
+        <div class="main-content">
+            <div class="section-title" style="margin-top: 0;">Professional Summary</div>
+            <p class="summary">
+                Eighth-semester Computer Systems Engineering student with a strong analytical mindset and a passion for backend development. Proactive problem-solver and <strong>Backend Lead</strong> currently architecting scalable educational management systems using FastAPI and PostgreSQL. Seeking to automate solutions as a Software Engineer Intern.
+            </p>
+
+            <div class="section-title">Education</div>
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>B.S. in Computer Systems Engineering</h3>
+                    <span>2022 — 2026</span>
+                </div>
+                <div class="experience-subheader">Instituto Tecnológico Superior de Ocotlán</div>
+                <ul>
+                    <li>Expected Graduation: June 2026</li>
+                    <li>Currently in 8th semester.</li>
+                </ul>
+            </div>
+
+            <div class="section-title">Experience & Projects</div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>SII Modernization Project</h3>
+                    <span>Current</span>
+                </div>
+                <div class="experience-subheader">Backend Lead | ITSO</div>
+                <ul>
+                    <li>Leading the backend development team in architecting a high-performance replacement for the institutional management system (SII).</li>
+                    <li>Implementing RESTful APIs with <strong>FastAPI</strong> and <strong>PostgreSQL</strong>.</li>
+                    <li>Managing migrations with <strong>Alembic</strong>.</li>
+                    <li>Digitizing the student admission process and creating views for HR, Finance, and Academic departments.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>HPE PoC Management Web App</h3>
+                    <span>Academic Project</span>
+                </div>
+                <div class="experience-subheader">Collaborator | Agile Team</div>
+                <ul>
+                    <li>Collaborated in a Scrum team to build a web application for managing Hewlett Packard Enterprise's "Proof of Concept" workflow.</li>
+                    <li>Streamlined hardware evaluation processes through automated tracking.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <h3>Custom Compiler Design</h3>
+                    <span>Academic Project</span>
+                </div>
+                <div class="experience-subheader">Independent Developer</div>
+                <ul>
+                    <li>Engineered core structure and generated assembly code for a custom language.</li>
+                    <li>Designed personalized conditional logic structures (EjecutarSi, SiNo) to master low-level data structures.</li>
+                </ul>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
